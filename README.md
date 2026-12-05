@@ -1,7 +1,7 @@
 # Noor website
 
 Landing page, privacy policy, terms of use and support page for the Noor iOS app.
-Plain static HTML + `style.css` (white and gold, matching the app), deployed on Vercel.
+Plain static HTML + `style.css` (white and gold, matching the app), live at https://noorathkar.app (Vercel project `noor-website`, team H squared; not linked to GitHub, so redeploy after editing).
 
 - `/privacy/` — Privacy Policy (English + Arabic)
 - `/terms/` — Terms of Use (English + Arabic)
